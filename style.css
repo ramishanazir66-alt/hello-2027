@@ -1,0 +1,280 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(
+        135deg,
+        #080d1c,
+        #14213d,
+        #253653
+    );
+
+    color: #ffffff;
+    font-family: Georgia, serif;
+    min-height: 100vh;
+    text-align: center;
+}
+
+h1 {
+    font-size: 65px;
+    color: #e8c77b;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px rgba(232, 199, 123, 0.4);
+}
+
+p {
+    font-size: 20px;
+    color: #e0e0e0;
+    letter-spacing: 1px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    line-height: 1.3;
+}
+
+.hero-message {
+    font-size: 21px;
+    color: #ded8c9;
+    line-height: 1.8;
+    max-width: 600px;
+    margin-top: 15px;
+    padding: 0 20px;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 16px 35px;
+
+    background: linear-gradient(
+        135deg,
+        #e8c77b,
+        #b99145
+    );
+
+    color: #10182b;
+    text-decoration: none;
+    font-size: 16px;
+    letter-spacing: 1px;
+    border-radius: 50px;
+
+    transition: 0.3s ease;
+}
+
+.hero-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(232, 199, 123, 0.4);
+}
+
+.message-section {
+    margin-top: 180px;
+    padding: 70px 25px;
+    max-width: 750px;
+    text-align: center;
+}
+
+.small-heading {
+    color: #d6b875;
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.message-section h2 {
+    color: #e8c77b;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.letter {
+    color: #e0e0e0;
+    font-size: 19px;
+    line-height: 2;
+    white-space: pre-line;
+}
+
+.signature {
+    color: #d6b875;
+    margin-top: 30px;
+    font-style: italic;
+}
+
+.release-section {
+    margin-top: 100px;
+    padding: 80px 25px;
+    max-width: 850px;
+    text-align: center;
+}
+
+.release-section h2 {
+    color: #e8c77b;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.release-section p:not(.small-heading) {
+    color: #ded8c9;
+    font-size: 18px;
+    line-height: 2;
+    white-space: pre-line;
+}
+
+.release-section h3 {
+    color: #d6b875;
+    font-size: 22px;
+    margin-top: 35px;
+    font-style: italic;
+}
+
+.dreams-section {
+    margin-top: 100px;
+    padding: 80px 25px;
+    width: 100%;
+    text-align: center;
+}
+
+.dreams-section h2 {
+    color: #e8c77b;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.dream-intro {
+    color: #ded8c9;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+#dreamInput {
+    padding: 15px;
+    width: 300px;
+    max-width: 90%;
+    border: 1px solid #d6b875;
+    border-radius: 30px;
+    background: #14213d;
+    color: white;
+    outline: none;
+}
+
+.dreams-section button {
+    padding: 15px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 30px;
+    background: #d6b875;
+    color: #10182b;
+    cursor: pointer;
+}
+
+#dreamList {
+    color: #e8c77b;
+    margin-top: 25px;
+}
+
+.wish-section {
+    margin-top: 100px;
+    padding: 80px 25px;
+    max-width: 800px;
+    text-align: center;
+}
+
+.wish-section h2 {
+    color: #e8c77b;
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+#wishText {
+    color: #e0e0e0;
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.wish-section button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #d6b875;
+    color: #10182b;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.wish-section button:hover {
+    transform: scale(1.05);
+}
+
+.stars {
+    position: fixed;
+    top: 20px;
+    left: 0;
+    width: 100%;
+    color: #f5d995;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 20px;
+    opacity: 1;
+    pointer-events: none;
+    z-index: 1000;
+    animation: floatingStars 3s ease-in-out infinite alternate;
+}
+
+@keyframes floatingStars {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(20px);
+    }
+}
+.stars {
+    position: fixed;
+    top: 20px;
+    left: 0;
+    width: 100%;
+    font-size: 40px;
+    text-align: center;
+    color: gold;
+    z-index: 9999;
+    pointer-events: none;
+}
+
+.stars {
+    position: fixed;
+    top: 20px;
+    left: 0;
+    width: 100%;
+    font-size: 40px;
+    text-align: center;
+    color: #f5d995;
+    z-index: 9999;
+    pointer-events: none;
+    animation: twinkle 2s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+    from {
+        opacity: 0.4;
+        text-shadow: 0 0 5px gold;
+    }
+
+    to {
+        opacity: 1;
+        text-shadow: 0 0 25px gold;
+    }
+}
